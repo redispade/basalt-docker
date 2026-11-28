@@ -5,6 +5,7 @@ services:
       args:
         BASALT_REF: ${BASALT_REF:-main}
         BUILD_JOBS: ${BUILD_JOBS:-16}
+        BASALT_MODELS: ${BASALT_MODELS:-all}
         APP_UID: ${LOCAL_UID:-1000}
         APP_GID: ${LOCAL_GID:-1000}
     gpus: all
@@ -13,9 +14,10 @@ services:
     shm_size: 1gb
     ports:
       - "11440:8080"
-    command:
-      - --api-key
-      - "${BASALT_API_KEY:?Set BASALT_API_KEY in .env}"
+    # Extra `basalt serve` flags live in .env as COMMAND (gitignored), so the
+    # API key and the private Host names never reach the committed config.
+    # Compose splits the string into argv words, as a shell would.
+    command: ${COMMAND:?Set COMMAND in .env}
     volumes:
       - ./basalt_config.json:/config/basalt_config.json:ro
       - ${MODELS_VOLUME:-./models}:/models:ro
