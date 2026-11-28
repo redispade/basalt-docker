@@ -4,7 +4,7 @@ services:
       context: .
       args:
         BASALT_REF: ${BASALT_REF:-main}
-        BUILD_JOBS: ${BUILD_JOBS:-16}
+        BUILD_JOBS: ${BUILD_JOBS:-}
         BASALT_MODELS: ${BASALT_MODELS:-all}
         APP_UID: ${LOCAL_UID:-1000}
         APP_GID: ${LOCAL_GID:-1000}

@@ -4,7 +4,8 @@ ARG CUDA_VERSION=13.4.3
 FROM nvidia/cuda:${CUDA_VERSION}-devel-ubuntu24.04 AS build
 
 ARG BASALT_REF=main
-ARG BUILD_JOBS=6
+# Empty = every CPU: the build resolves it with nproc, like upstream's -j"$(nproc)".
+ARG BUILD_JOBS=
 # Required by the new build (cmake/models.cmake): "all", or a semicolon list of
 # architecture ids from: qwen4exp deepseek41 qwen35 hy4flash inkling2 ernie55 gemma4
 ARG BASALT_MODELS=all
@@ -30,7 +31,7 @@ RUN git clone --depth 1 --branch "${BASALT_REF}" \
 RUN python3 -m venv /opt/venv \
     && /opt/venv/bin/pip install --no-cache-dir -r requirements.txt \
     && cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBASALT_MODELS="${BASALT_MODELS}" \
-    && cmake --build build --parallel "${BUILD_JOBS}" \
+    && cmake --build build --parallel "${BUILD_JOBS:-$(nproc)}" \
     && rm -rf build .git
 
 FROM nvidia/cuda:${CUDA_VERSION}-runtime-ubuntu24.04 AS runtime
