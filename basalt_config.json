@@ -1,10 +1,16 @@
 {
   "version": 2,
   "models": [
-    {"model": "/models/Swift-Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S.basalt", "gpu": "0", "kv": "int8", "max-context": 262144, "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true, "expert-profile-save": "/home/basalt/.cache/expert.swift.prof" },
-    {"model": "/models/Qwen3.8-FN-GSQ-RCO-IQ3_XXS.basalt", "gpu": "0", "kv": "int8", "max-context": 262144, "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true, "expert-profile-save": "/home/basalt/.cache/expert.fn.prof" },
-    {"model": "/models/Inkling-2-Mini-NVFP4-MX8.basalt", "gpu": "0", "kv": "fp8", "max-context": 262144, "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true },
-    {"model": "/models/Gemma-4-26B-A4B-it-NVFP4-F8.basalt", "gpu": "0", "kv": "fp8", "max-context": 262144, "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true }
+    {"model": "/models/Swift-Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true, "expert-profile-save": "/home/basalt/.cache/expert.swift.prof" },
+    {"model": "/models/Swift-Qwen3.8-Flash-Next-GSQ-RCO-abliterated-IQ3_S.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true, "expert-profile-save": "/home/basalt/.cache/expert.swift-abliterated.prof" },
+    {"model": "/models/Qwen4-35B-A3B-NVFP4.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true, "expert-profile-save": "/home/basalt/.cache/qwen4exp-40x256.prof" },
+    {"model": "/models/Qwen4-35B-A3B-Abliterated-NVFP4.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true, "expert-profile-save": "/home/basalt/.cache/qwen4exp-abliterated.prof" },
+    {"model": "/models/Swift-Inkling-2-GSQ-RCO-IQ3_S.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true },
+    {"model": "/models/Inkling-2-Mini-NVFP4-MX8.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true },
+    {"model": "/models/Inkling-2-Mini-Uncensored-NVFP4-MX8-DFlash2.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true },
+    {"model": "/models/Inkling-2-Mini-Unbound-v3.1-DFlash2.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true },
+    {"model": "/models/Gemma-4-26B-A4B-it-NVFP4-F8.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true },
+    {"model": "/models/Huihui-gemma-4-26B-A4B-it-abliterated-NVFP4-F8.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true }
   ],
   "engine": {
     "resident-experts": true,
