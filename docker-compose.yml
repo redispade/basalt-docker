@@ -11,7 +11,7 @@ services:
     gpus: all
     init: true
     restart: unless-stopped
-    shm_size: 1gb
+    shm_size: 2gb
     ports:
       - "11440:8080"
     # Extra `basalt serve` flags live in .env as COMMAND (gitignored), so the
