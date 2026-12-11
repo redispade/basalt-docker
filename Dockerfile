@@ -49,8 +49,7 @@ ARG APP_GID=1000
 # libstdc++ and needs no libgomp (no shipped binary links OpenMP).
 RUN apt-get update \
     && env DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
-        ca-certificates \
-        python3 \
+        ca-certificates libavcodec60 libavformat60 libavutil58 libswscale7 python3 \
     && rm -rf /var/lib/apt/lists/* \
     && mkdir -p /home/basalt \
     && chown "${APP_UID}:${APP_GID}" /home/basalt
