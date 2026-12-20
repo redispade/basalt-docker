@@ -9,6 +9,7 @@
     {"model": "/models/Qwen4-35B-A3B-Unbound-NVFP4.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true, "expert-profile-save": "/home/basalt/.cache/qwen4exp-abliterated.prof" },
     {"model": "/models/Inkling-2-Mini-NVFP4-MX8.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "kv": "fp8", "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true },
     {"model": "/models/Inkling-2-Mini-Unbound-v3.1-DFlash2.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true },
+    {"model": "/models/Mistral-5-Nano-Preview-MXFP4.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "kv": "fp8", "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true },
     {"model": "/models/Gemma-4-26B-A4B-it-NVFP4-F8.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "kv": "fp8", "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true },
     {"model": "/models/Huihui-gemma-4-26B-A4B-it-abliterated-NVFP4-F8.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "kv": "fp8", "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true }
   ],
@@ -19,5 +20,5 @@
     "expert-profile-save-every": 0.5,
     "conversation-cache-mib": 4096
   },
-  "server": { "host": "0.0.0.0", "port": 8080, "lazy": true }
+  "server": { "host": "0.0.0.0", "port": 8080, "lazy": true, "health-loading": 503 }
 }
