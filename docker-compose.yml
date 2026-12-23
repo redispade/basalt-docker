@@ -25,4 +25,5 @@ services:
     volumes:
       - ./basalt_config.json:/config/basalt_config.json:ro
       - ${MODELS_VOLUME:-./models}:/models:ro
+      - ${MODELS_VOLUME2:-./models2}:/models2:ro
       - ./cache:/home/basalt/.cache
