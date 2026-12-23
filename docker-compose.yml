@@ -23,7 +23,7 @@ services:
     # Compose splits the string into argv words, as a shell would.
     command: ${COMMAND:?Set COMMAND in .env}
     volumes:
-      - ./basalt_config.json:/config/basalt_config.json:ro
+      - ./basalt_config.json:/config/basalt_config.json
       - ${MODELS_VOLUME:-./models}:/models:ro
       - ${MODELS_VOLUME2:-./models2}:/models2:ro
       - ./cache:/home/basalt/.cache
