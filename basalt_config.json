@@ -7,12 +7,12 @@
     {"model": "/models/Swift-Inkling-2-GSQ-RCO-IQ3_S.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "kv": "fp8", "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true },
     {"model": "/models/Qwen4-35B-A3B-NVFP4.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true, "reasoning-effort": "xhigh", "expert-profile-save": "/home/basalt/.cache/qwen4exp-40x256.prof" },
     {"model": "/models/Qwen4-35B-A3B-Unbound-NVFP4.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true, "reasoning-effort": "xhigh", "expert-profile-save": "/home/basalt/.cache/qwen4exp-abliterated.prof" },
-    {"model": "/models/Inkling-2-Mini-NVFP4-MX8.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "kv": "fp8", "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true },
     {"model": "/models/Inkling-2-Mini-Unbound-v3.1-DFlash2.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true },
-    {"model": "/models/Mistral-5-Nano-Preview-MXFP4.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "kv": "fp8", "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true },
+    {"model": "/models/Mistral-5-Nano-95B-A7B-Unbound-MXFP4.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "kv": "fp8", "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true },
     {"model": "/models/Gemma-4-26B-A4B-it-NVFP4-F8.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "kv": "fp8", "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true },
     {"model": "/models/Huihui-gemma-4-26B-A4B-it-abliterated-NVFP4-F8.basalt", "gpu": "0", "max-running": 4, "max-context": 262144, "kv": "fp8", "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true },
     {"model": "/models2/DeepSeek-V4.1-Flash-1214-Unbound-UD-Q2_K_XL-IQ2_XXS.basalt", "gpu": "0", "max-running": 4, "max-context": 131072, "kv": "fp8", "vision": "dynamic", "idle-unload": 600, "fit-max-tokens": true},
+    {"model": "/models/Muse-Glimmer-1.5-30B-Unbound-STQ-3.00bpw-Attn3.50.basalt", "gpu": "0", "max-running": 1, "max-context": 131072, "kv": "int8", "spec": 16, "vision": "dynamic", "vram-reserve-mib": 300, "idle-unload": 600, "fit-max-tokens": true},
     {"model": "/models/Muse-Glimmer-1.5-30B-STQ-3.00bpw-Attn3.50.basalt", "gpu": "0", "max-running": 1, "max-context": 131072, "kv": "int8", "spec": 16, "vision": "dynamic", "vram-reserve-mib": 300, "idle-unload": 600, "fit-max-tokens": true}
   ],
   "engine": {
